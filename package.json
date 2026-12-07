@@ -46,7 +46,7 @@
 		"globals": "^17.15.0"
 	},
 	"devDependencies": {
-		"@timbic/prettier-config": "2.0.4",
+		"@timbic/prettier-config": "2.0.5",
 		"bumpp": "12.3.0",
 		"husky": "9.1.7",
 		"lint-staged": "17.6.3",
